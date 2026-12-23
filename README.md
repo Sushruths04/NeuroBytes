@@ -1,3 +1,23 @@
+<p align="center"><img src="docs/banner.svg" alt="NeuroBytes" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"></p>
+
+<p align="center">
+<img src="docs/media/NeuroBytes.webp" width="70%" alt="The team web app" title="The team web app">
+<br><sub>The team web app</sub></p>
+
+## At a glance
+
+```mermaid
+flowchart LR
+n0["3 s of EEG, 17 channels"] --> n1["Ridge scorers"]
+n0 --> n2["Contrastive networks"]
+n1 --> n3["Rank fusion"]
+n2 --> n3 --> n4["Balancing"] --> n5["102 videos, ranked"]
+classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
+class n0,n1,n2,n3,n4,n5 s
+```
+
 # NeuroBytes: EEG-to-video retrieval
 
 **SchubKI National AI Hackathon 2026, EEG mind-reading challenge. Team BierBytes: Sushruth Shivaraju and Ayush Shetty.**
