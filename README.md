@@ -1,6 +1,6 @@
-<img src="docs/media/header.webp" width="100%" alt="Neuro Bytes. Which video were you watching? Ask your brainwaves.">
+<img src="docs/media/header.webp" width="100%" alt="NeuroBytes. Works out which video a person watched from their EEG.">
 
-**Someone watches a three-second video. We only see their brain signals, and guess which of 102 videos it was.** Pure luck is right 1% of the time. NeuroBytes is right **36%** of the time on the first try, and has the right video in its top five **67%** of the time.
+NeuroBytes works out which of 102 videos a person was watching, using three seconds of their brain signals (EEG). It is right **36%** of the time on the first guess and has the right video in its top five **67%** of the time. Chance is 1% and 5%.
 
 SchubKI National AI Hackathon 2026, EEG mind-reading challenge. Team BierBytes: Sushruth Shivaraju and Ayush Shetty.
 
@@ -8,7 +8,7 @@ SchubKI National AI Hackathon 2026, EEG mind-reading challenge. Team BierBytes: 
 
 ## How it works
 
-<img src="docs/media/how-it-works.webp" width="100%" alt="1. Record: 3 seconds of EEG from 17 sensors. 2. Compare: Many small models match it to 102 videos. 3. Combine: Their rankings are merged into one. 4. Rank: The most likely video comes first.">
+<img src="docs/media/how-it-works.webp" width="100%" alt="Record: 3 seconds of EEG from 17 sensors. Compare: Many small models match it to 102 videos. Combine: Their rankings are merged into one. Rank: The most likely video comes first.">
 
 ## Submission
 
