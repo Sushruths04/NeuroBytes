@@ -1,28 +1,14 @@
-<p align="center"><img src="docs/banner.svg" alt="NeuroBytes" width="100%"></p>
+<img src="docs/media/header.webp" width="100%" alt="Neuro Bytes. Which video were you watching? Ask your brainwaves.">
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"></p>
+**Someone watches a three-second video. We only see their brain signals, and guess which of 102 videos it was.** Pure luck is right 1% of the time. NeuroBytes is right **36%** of the time on the first try, and has the right video in its top five **67%** of the time.
 
-<p align="center">
-<img src="docs/media/NeuroBytes.webp" width="70%" alt="The team web app" title="The team web app">
-<br><sub>The team web app</sub></p>
+SchubKI National AI Hackathon 2026, EEG mind-reading challenge. Team BierBytes: Sushruth Shivaraju and Ayush Shetty.
 
-## At a glance
+[Report, 2 pages](report/BierBytes_Report.pdf) · [Presentation video](presentation/BierBytes_Final.mp4) · [Run the web app](#please-build-and-run-our-web-app) · [Reproduce the score](#quickstart-windows-macos-linux)
 
-```mermaid
-flowchart LR
-n0["3 s of EEG, 17 channels"] --> n1["Ridge scorers"]
-n0 --> n2["Contrastive networks"]
-n1 --> n3["Rank fusion"]
-n2 --> n3 --> n4["Balancing"] --> n5["102 videos, ranked"]
-classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
-class n0,n1,n2,n3,n4,n5 s
-```
+## How it works
 
-# NeuroBytes: EEG-to-video retrieval
-
-**SchubKI National AI Hackathon 2026, EEG mind-reading challenge. Team BierBytes: Sushruth Shivaraju and Ayush Shetty.**
-
-From a 3-second, 17-channel EEG recording, rank the 102 candidate videos so that the video the person was watching comes first.
+<img src="docs/media/how-it-works.webp" width="100%" alt="1. Record: 3 seconds of EEG from 17 sensors. 2. Compare: Many small models match it to 102 videos. 3. Combine: Their rankings are merged into one. 4. Rank: The most likely video comes first.">
 
 ## Submission
 
@@ -179,3 +165,5 @@ On Windows PowerShell, write the paths as `-v "C:\path\to\eeg-mind-reading-chall
 ## License
 
 NeuroBytes Source-Available License; see [LICENSE](LICENSE). You may view the code. The challenge organizers and jury may run and reproduce it for evaluation. Any other use, copying or redistribution requires the owners' written permission.
+
+<sub><a href="docs/README_previous.md">Earlier version of this page</a></sub>
